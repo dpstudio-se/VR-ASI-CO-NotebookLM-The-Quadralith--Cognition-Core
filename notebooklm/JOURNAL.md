@@ -22,4 +22,9 @@ Append-only för det här repot. Foundation-filen `journal.md` är snapshot och 
 
 [EST] Remote i den källan är läsning av foundation `2d6261acedacaa7f9eb8d52dc35897643f1a65fb`. Admission är STOP. VR-ASI-CO styr bygget. NOTEBOOK-LM är samma systems yta.
 
+## 2026-12-20 — README styr in i remote
+
+[EST] Anteckningen README.md i QΨ-01 citerades med öppningen VR-ASI-CO Built By T€@X™. Repots README.md öppnar nu med sessionens namn och säger åt läsaren att gå in i remote mot foundation `2d6261acedacaa7f9eb8d52dc35897643f1a65fb` som REFERENCE-ONLY.
+
+
 
