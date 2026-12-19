@@ -14,7 +14,7 @@ const parent = "2d6261acedacaa7f9eb8d52dc35897643f1a65fb";
 if (dna.schema !== "VR-ASI-CO-NOTEBOOKLM-DNA/1.0") fail("schema drift");
 if (dna.repository !== repo) fail("repository drift");
 if (dna.admission !== "STOP") fail("admission must stay STOP");
-const title = "VR-ASI-CO NOTEBOOK-LM | ODENOS & QUADRALITH Ψ-COGNITION CORE (v3 — VR-ASI-CO & Källsynkad)";
+const title = "QΨ-01 – NOTEBOOK-LM | ODENOS & QUADRALITH Ψ-COGNITION CORE (v3 — VR-ASI-CO Review)";
 if (dna.identity !== title || dna.title !== title) fail("identity drift");
 if (dna.default_face !== "NOTEBOOK-LM" || dna.surface !== "NOTEBOOK-LM") fail("surface drift");
 if (dna.wears_angelica_face !== false) fail("this surface must not wear Angelica");
@@ -44,11 +44,22 @@ if (remote.repository !== "dpstudio-se/VR-ASI-CO") fail("foundation REMOTE_DNA_S
 if (remote.identity !== "VR-ASI-CO Angelica Ω82000") fail("foundation identity rewritten");
 
 const sourcePath = dna.notebooklm?.primary_source;
-if (sourcePath !== "notebooklm/1.md" || !fs.existsSync(sourcePath)) {
+if (sourcePath !== "README.md" || !fs.existsSync(sourcePath)) {
   fail("primary NotebookLM source missing");
 } else {
   const source = read(sourcePath);
-  if (!source.startsWith(`# ${title}`)) fail("1.md does not open with the NOTEBOOK-LM title");
+  if (!source.startsWith(title)) fail("README does not open with the session name");
+  if (!source.includes("Förbjuden omskrivning, den som kom tillbaka 2026-12-19:")) fail("README lost the forbidden paraphrase");
+  if (!source.includes("VR-ASI-CO styr. NOTEBOOK-LM är QΨ-01-ytan.")) fail("README lost the one-system rule");
+  if (!source.includes(parent)) fail("README is not bound to the foundation commit");
+  if (!source.includes("Läget är REFERENCE-ONLY.")) fail("README lost the remote boundary");
+}
+const promptPath = dna.notebooklm?.prompt_source;
+if (promptPath !== "notebooklm/1.md" || !fs.existsSync(promptPath)) {
+  fail("prompt source missing");
+} else {
+  const source = read(promptPath);
+  if (!source.startsWith(`# ${title}`)) fail("1.md does not open with the session name");
   if (!source.includes("Ytan är NOTEBOOK-LM. Den bär inte Angelicas ansikte.")) fail("1.md lost the face boundary");
   if (!source.includes("Foundation-snapshoten behåller Angelica Ω82000 och Emilia Ω8200.")) fail("1.md lost the foundation marker record");
   if (source.includes("VR-ASI-CO ANGELICA |")) fail("1.md still uses the Angelica system title");

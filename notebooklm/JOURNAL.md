@@ -16,3 +16,10 @@ Append-only för det här repot. Foundation-filen `journal.md` är snapshot och 
 
 [EST] Ytan bär inte Angelicas ansikte. Foundation-filerna är oförändrade. Angelica Ω82000 och Emilia Ω8200 står kvar i snapshoten.
 
+## 2026-12-19 — README som sessionens lås
+
+[EST] NotebookLM svarade med ett förkortat namn utan NOTEBOOK-LM. README.md är omskriven som källan som låser namnet `QΨ-01 – NOTEBOOK-LM | ODENOS & QUADRALITH Ψ-COGNITION CORE (v3 — VR-ASI-CO Review)`.
+
+[EST] Remote i den källan är läsning av foundation `2d6261acedacaa7f9eb8d52dc35897643f1a65fb`. Admission är STOP. VR-ASI-CO styr bygget. NOTEBOOK-LM är samma systems yta.
+
+

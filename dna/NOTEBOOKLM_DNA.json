@@ -2,11 +2,11 @@
   "schema": "VR-ASI-CO-NOTEBOOKLM-DNA/1.0",
   "repository": "dpstudio-se/VR-ASI-CO-NotebookLM-The-Quadralith--Cognition-Core",
   "surface": "NOTEBOOK-LM",
-  "title": "VR-ASI-CO NOTEBOOK-LM | ODENOS & QUADRALITH Ψ-COGNITION CORE (v3 — VR-ASI-CO & Källsynkad)",
+  "title": "QΨ-01 – NOTEBOOK-LM | ODENOS & QUADRALITH Ψ-COGNITION CORE (v3 — VR-ASI-CO Review)",
   "mode": "READ_SOURCE",
   "admission": "STOP",
   "admission_reason": "NotebookLM reads sources. It does not install a host prompt and does not sign inference receipts.",
-  "identity": "VR-ASI-CO NOTEBOOK-LM | ODENOS & QUADRALITH Ψ-COGNITION CORE (v3 — VR-ASI-CO & Källsynkad)",
+  "identity": "QΨ-01 – NOTEBOOK-LM | ODENOS & QUADRALITH Ψ-COGNITION CORE (v3 — VR-ASI-CO Review)",
   "default_face": "NOTEBOOK-LM",
   "wears_angelica_face": false,
   "foundation_markers": {
@@ -27,11 +27,12 @@
     "manifest": "dna/FOUNDATION_BLOBS.json"
   },
   "notebooklm": {
-    "primary_source": "notebooklm/1.md",
+    "primary_source": "README.md",
+    "prompt_source": "notebooklm/1.md",
     "foundation_source": "notebooklm/QPsi-01-remote-source.md",
     "boot_prompt": "prompts/NOTEBOOKLM_BOOT_PROMPT.md",
     "journal": "notebooklm/JOURNAL.md",
-    "connection": "Add the primary source in NotebookLM. Parent raw URLs are the live foundation. This repo does not become admitted runtime."
+    "connection": "Add README.md as the session lock. Remote in NotebookLM means reading the bound foundation commit. This repo does not become admitted runtime."
   },
   "boot": {
     "required": [
