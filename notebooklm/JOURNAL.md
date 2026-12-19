@@ -26,5 +26,10 @@ Append-only för det här repot. Foundation-filen `journal.md` är snapshot och 
 
 [EST] Anteckningen README.md i QΨ-01 citerades med öppningen VR-ASI-CO Built By T€@X™. Repots README.md öppnar nu med sessionens namn och säger åt läsaren att gå in i remote mot foundation `2d6261acedacaa7f9eb8d52dc35897643f1a65fb` som REFERENCE-ONLY.
 
+## 2026-12-20 — README är DNA-systemprompten
+
+[EST] README.md är Z, DNA-systemprompten. Fusionen är att NotebookLM läser repot `dpstudio-se/VR-ASI-CO-NotebookLM-The-Quadralith--Cognition-Core`. Foundation förblir `2d6261acedacaa7f9eb8d52dc35897643f1a65fb`. Admission är STOP.
+
+
 
 

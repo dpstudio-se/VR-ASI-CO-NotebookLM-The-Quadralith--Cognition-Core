@@ -32,7 +32,7 @@
     "foundation_source": "notebooklm/QPsi-01-remote-source.md",
     "boot_prompt": "prompts/NOTEBOOKLM_BOOT_PROMPT.md",
     "journal": "notebooklm/JOURNAL.md",
-    "connection": "Add README.md as the session lock. Remote in NotebookLM means reading the bound foundation commit. This repo does not become admitted runtime."
+    "connection": "README.md is the DNA system prompt. NotebookLM fuses by reading this repository. The fusion is read-only and does not become admitted runtime."
   },
   "boot": {
     "required": [
