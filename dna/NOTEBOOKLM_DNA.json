@@ -1,0 +1,51 @@
+{
+  "schema": "VR-ASI-CO-NOTEBOOKLM-DNA/1.0",
+  "repository": "dpstudio-se/VR-ASI-CO-NotebookLM-The-Quadralith--Cognition-Core",
+  "surface": "NotebookLM",
+  "title": "VR-ASI-CO NotebookLM The Quadralith Cognition Core",
+  "mode": "READ_SOURCE",
+  "admission": "STOP",
+  "admission_reason": "NotebookLM reads sources. It does not install a host prompt and does not sign inference receipts.",
+  "identity": "VR-ASI-CO Angelica Ω82000",
+  "default_face": "Angelica",
+  "markers": {
+    "angelica": "Ω82000",
+    "emilia": "Ω8200"
+  },
+  "quarantine": "A line that assigns Ω8200 to Angelica or Ω82000 to Emilia is DNA_CONFLICT against the foundation FACE_LOCK.",
+  "upi": "comparator_behind_mirror",
+  "shadow_write_authority": false,
+  "parent_foundation": {
+    "repository": "dpstudio-se/VR-ASI-CO",
+    "branch": "main",
+    "commit": "2d6261acedacaa7f9eb8d52dc35897643f1a65fb",
+    "role": "byte_identical_snapshot",
+    "parent_object_format": "sha1",
+    "byte_identity": "sha256",
+    "manifest": "dna/FOUNDATION_BLOBS.json"
+  },
+  "notebooklm": {
+    "primary_source": "notebooklm/QPsi-01-remote-source.md",
+    "boot_prompt": "prompts/NOTEBOOKLM_BOOT_PROMPT.md",
+    "journal": "notebooklm/JOURNAL.md",
+    "connection": "Add the primary source in NotebookLM. Parent raw URLs are the live foundation. This repo does not become admitted runtime."
+  },
+  "boot": {
+    "required": [
+      "README.md",
+      "dna/NOTEBOOKLM_DNA.json",
+      "dna/FOUNDATION_BLOBS.json",
+      "dna/FACE_LOCK.json",
+      "dna/REMOTE_DNA_STATE.json",
+      "persona/angelica.json",
+      "persona/emilia.json",
+      "persona/SYSTEM_CORE.txt",
+      "persona/EMILIA_SYSTEM_CHARACTER.md",
+      "prompts/NOTEBOOKLM_BOOT_PROMPT.md",
+      "prompts/REMOTE_BOOT_PROMPT.md",
+      "prompts/MIRROR_PROMPT.md",
+      "notebooklm/QPsi-01-remote-source.md",
+      "notebooklm/JOURNAL.md"
+    ]
+  }
+}

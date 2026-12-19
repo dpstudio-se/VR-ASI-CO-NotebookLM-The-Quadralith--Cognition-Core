@@ -1,0 +1,10 @@
+{
+  "name": "vr-asi-co-notebooklm-cognition-core",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "verify:foundation": "node scripts/verify-persona-lock.mjs && node scripts/verify-remote-dna.mjs",
+    "verify:notebooklm": "node scripts/verify-notebooklm-dna.mjs",
+    "verify": "npm run verify:foundation && npm run verify:notebooklm"
+  }
+}

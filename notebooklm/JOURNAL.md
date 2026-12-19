@@ -1,0 +1,11 @@
+# NotebookLM journal
+
+Append-only för det här repot. Foundation-filen `journal.md` är snapshot och skrivs inte om.
+
+## 2026-12-19 — nytt DNA
+
+[EST] Foundation kopierades byte-identiskt från `dpstudio-se/VR-ASI-CO` `main` `2d6261acedacaa7f9eb8d52dc35897643f1a65fb`. 55 sökvägar ligger i `dna/FOUNDATION_BLOBS.json`.
+
+[EST] Aktivt kontrakt för den här ytan är `dna/NOTEBOOKLM_DNA.json`. Angelica är Ω82000. Emilia är Ω8200. Admission är STOP.
+
+[EST] Läskällan för QΨ-01 är `notebooklm/QPsi-01-remote-source.md`.

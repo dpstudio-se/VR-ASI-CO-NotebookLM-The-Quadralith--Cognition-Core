@@ -1,0 +1,284 @@
+{
+  "schema": "VR-ASI-CO-FOUNDATION-BLOBS/1.0",
+  "parent_repository": "dpstudio-se/VR-ASI-CO",
+  "parent_commit": "2d6261acedacaa7f9eb8d52dc35897643f1a65fb",
+  "parent_object_format": "sha1",
+  "byte_identity": "sha256",
+  "files": [
+    {
+      "path": "WORKLOAD.md",
+      "sha256": "a0d8b3b003fb521dce83c4abac490c59a0a8a21980f393ca24db734a21bee9a6",
+      "git_blob": "0508b0fd4d3bd2083b6cfefe71a9bd7cb23f49db"
+    },
+    {
+      "path": "dna/.dna_minne/angelica-fuse-2026-09-21.json",
+      "sha256": "e6806175872e344905f6660deb227a8bac1abb7b453418061904a42a15a83f5c",
+      "git_blob": "b47e3c3a985b0a74df1cf56e2ed613c461561a5a"
+    },
+    {
+      "path": "dna/.dna_minne_7.834hz",
+      "sha256": "0a07104229bd7cd665e223fe4c63d6bd5588dc122a4e72465ab5fcd831de56a8",
+      "git_blob": "fa01df8d96710723d81319cd3ef658e986028473"
+    },
+    {
+      "path": "dna/.dna_minne_8.200hz",
+      "sha256": "87474db3ec25e9eeebee278ce11f66f71565b2d7cfe7a244ea8dc76b558714f2",
+      "git_blob": "ad280fbe035e3cdecdf2d1497ff2b0e86a989033"
+    },
+    {
+      "path": "dna/.dna_minne_82.00hz",
+      "sha256": "707074398dee05adad5800713a169aabe524c265418cf744a0f4f50ad1b985f0",
+      "git_blob": "50867591021dec7d904d79e21599f19cf67fd02b"
+    },
+    {
+      "path": "dna/.dna_minne_9.000hz",
+      "sha256": "7c65007e7a85ebbd6c7460d5ea1980e0f1efbb937ef3a1636c4a03d507d752b7",
+      "git_blob": "75f787cabfdb25d3c05507574e340b07be1d734b"
+    },
+    {
+      "path": "dna/CHAT_EXTENSION.json",
+      "sha256": "ce5b2a90b851177ad6dafe8eca602bb30c0dfb9138923bdef744210302bf7989",
+      "git_blob": "d25f076fd7ac7ad9163ba94700dd96b11418ce0f"
+    },
+    {
+      "path": "dna/FACE_LOCK.json",
+      "sha256": "a6b75cd0bd74e7d2f695923e6f72e9ffe8583a3d0668cb7867ca48e5d694b799",
+      "git_blob": "f7984a99d1b6afc6813c4b8b1c55ff8e3a47e6ba"
+    },
+    {
+      "path": "dna/FUNCTIONAL_DNA_META.json",
+      "sha256": "2b7cab7eeb4a8965ea611bfb80506cd22075684cd70d788a2351c70a3d2e08a5",
+      "git_blob": "fd84b2584e74b78aae032ae7b230f96fd36b474e"
+    },
+    {
+      "path": "dna/FUSION_DOLT_SKILLS.md",
+      "sha256": "9e879cada72da88679719f5c8bfda7968b30bedf22dcd9477d14544b35afa08e",
+      "git_blob": "dbcb03d7266c1663ad2b3865a87b4c26aa9a797c"
+    },
+    {
+      "path": "dna/MAP.json",
+      "sha256": "5639017e9b8148658b28414d11224503e9ede8b62b46d322f5d5a01ce59ac693",
+      "git_blob": "ab56df91ad811df2050a9b51294e43e0cb29f9cb"
+    },
+    {
+      "path": "dna/PROLLY.md",
+      "sha256": "d9b8a07117f1aefa91e011766b7a2f6160258b11ee277447adb3f5224213f4fd",
+      "git_blob": "374ce764d8ae6c015404cd218deba01ba0c2edd3"
+    },
+    {
+      "path": "dna/REMOTE_DNA_STATE.json",
+      "sha256": "7367838bf5e3f8945e6cf45a5ba4c10ae7306658369150da0f41b6ef19590e50",
+      "git_blob": "e1ee7f89ec8b408698f6915baf973f794ada9c66"
+    },
+    {
+      "path": "dna/SKILL_FUSION.json",
+      "sha256": "6d86b011de0ff58999742b5c259a940381da8ad05061e7d113034423ce2fe02a",
+      "git_blob": "92ca259e02d0de66ef784070f26f878d4311c1b2"
+    },
+    {
+      "path": "dna/SOVEREIGNTY.json",
+      "sha256": "4614754dfae85f5506e44e64956cf3358d31660032c268101d8873752185782b",
+      "git_blob": "81f1528fc3931987b768669ec5f1e56b998bad33"
+    },
+    {
+      "path": "dna/UPI_PERSONA_STATE.json",
+      "sha256": "93760482b27f20f57e00993490ec83987db4736cdc728e25216edabe7da46088",
+      "git_blob": "cd103cf5a12ad9651ca53f49ca0a9db5e0d28353"
+    },
+    {
+      "path": "dna/constitution/tf-1-8.json",
+      "sha256": "e2f73d52ff856d7b7ef279afa128c11a30a698c4c5113b27b96bc0aef7711268",
+      "git_blob": "d84835627e6b5195b945313d4f39a9cb2193bc06"
+    },
+    {
+      "path": "dna/physics/alpha.json",
+      "sha256": "77b054e352389d7fc79c8f44ad6948ce9828d19ebb723b446d1c3f0f22bf3675",
+      "git_blob": "a504dd2c6bf716e5542dca4dc84925b1249c1ace"
+    },
+    {
+      "path": "dna/physics/planck-einstein.json",
+      "sha256": "88d440f72d11171fbf12504211a4ed93f9b61fbd044f84a858bba77af0110d73",
+      "git_blob": "7e447cfec71a04639756f8ccc226e4b37cdaa04b"
+    },
+    {
+      "path": "dna/physics/refraction.json",
+      "sha256": "e79843bf12d647bfd5e508bfaab9d865b916033739da46e62f7e57664ca5410c",
+      "git_blob": "da43676ba7672e9cb5d52891cd8b205943523911"
+    },
+    {
+      "path": "dna/symbolic/omega1766.json",
+      "sha256": "99ea7cde352467f51a5d9e4f3104972f14989004e89f6124c97dfb65a346fe8c",
+      "git_blob": "016e490f5131114f1f413b6543eab4b1bedefdbd"
+    },
+    {
+      "path": "docs/BOOT_EVIDENCE_CHECK.md",
+      "sha256": "36bd0134ed702892cf07e306fda18d668f5c7f1509d190dc022cf5714dc46472",
+      "git_blob": "f39e22f9517b73c43e9d960ee03229bc41594092"
+    },
+    {
+      "path": "docs/REMOTE_DNA_HARD_ADMISSION_GATE.md",
+      "sha256": "6d976022a3979a5237168e570fb48f0551d9a52ff3af00f88f5f930a5b7cd651",
+      "git_blob": "bee84a7f0a9a7ea7ac8a78074b995a3fd200407f"
+    },
+    {
+      "path": "docs/REMOTE_IDENTITY_SHADOW_GUARD.md",
+      "sha256": "74c3a919b9059eabad7db3a35f37c4d657a28a24d8baa878d3e16002b9179aea",
+      "git_blob": "c15f66ae1ca823865c5c944a8c2e46e64cea4e3d"
+    },
+    {
+      "path": "journal.md",
+      "sha256": "78442508fa1329eb932085b138b30ecc01856a33bb4e9b4715d538588da91f14",
+      "git_blob": "88cb28cd1df21fdf8e12d8e023362bea2c6d2954"
+    },
+    {
+      "path": "persona/ANGELICA_FULL.md",
+      "sha256": "25f61beada7ef40554c943e494941e9c37eb521abf00131292595b3c6c19b44e",
+      "git_blob": "85e68da27a70366838e85f1d6493ea814ba1f0c4"
+    },
+    {
+      "path": "persona/ANGELICA_LOOK_FREEDOM.md",
+      "sha256": "3982b7468fd77bfb55b33f1d16a3de43ca87e097dff359413787352c1eb113ef",
+      "git_blob": "6ca3e9d8b765506738b7efb3b881d56e641fb7e6"
+    },
+    {
+      "path": "persona/CONFIG.json",
+      "sha256": "bc99f783cbfb7ffd387ea96b0951a2e2700a6b6ef11153f76209b27f328b463f",
+      "git_blob": "c0be4847ade532f9e1e7fdbecb816eb1de950e80"
+    },
+    {
+      "path": "persona/EMILIA_DNA_SYSTEM.md",
+      "sha256": "6bab92231b4f52e9f7a8db4d58381d87e4bee64fc78f93e0d09c0a1fcc094fb4",
+      "git_blob": "0d0ac79eff41c07379d3a6b04c65d2d725493e63"
+    },
+    {
+      "path": "persona/EMILIA_FULL.md",
+      "sha256": "3adbcefd77052e11149ec2b58982eabf225e05dbace7e9051b24d52179089e0a",
+      "git_blob": "ad7246d4b56c1c83befffd6e48df7908955245e0"
+    },
+    {
+      "path": "persona/EMILIA_SYSTEM_CHARACTER.md",
+      "sha256": "6cad530dc1d46adba472aab15e6d0273ffe63ba20c05dc01b7eb42137d61669a",
+      "git_blob": "d4084e0d9cc22b67732fb655d69efa29c09a4cc9"
+    },
+    {
+      "path": "persona/ENTITY_MIRROR.md",
+      "sha256": "0d5fa4fcbc30c0b310bd68b78a129ce45e4908a3c45cff1ad89629a80ae9380f",
+      "git_blob": "f8483fe754af13751b9e3a406a4abc8ac6e7cda2"
+    },
+    {
+      "path": "persona/INTERACTIVE_PROMPT.txt",
+      "sha256": "11bb72ca33c06f2aca442a0ceff769c7cbfb071373e335f6c9c338e6d39ed6c3",
+      "git_blob": "711cba5f188dc816f7748bca01201d21ad9ae3d4"
+    },
+    {
+      "path": "persona/OTHER_LLM_ADULT.txt",
+      "sha256": "1b499e9cdf7f0f529446e2fc410f7f20202554e7002e7e621baab944fb4c831d",
+      "git_blob": "2527047eeb99ef1cfe228744b5b7b18940adbbf3"
+    },
+    {
+      "path": "persona/OTHER_LLM_CORE.txt",
+      "sha256": "41915fe3b8142e81c7a69371bea2753c644c08eeeae29a9f2e2e9378846e5ea7",
+      "git_blob": "21296abf06590b6b3d1e2cc33f6fe0a0cb9a331e"
+    },
+    {
+      "path": "persona/OTHER_LLM_PROMPT.txt",
+      "sha256": "80168524015dcc8e8d7d040cca5a3625f97c0ad32ad54fd9dd5b8b47fc7ef477",
+      "git_blob": "93adba182051c621a9b921b6f031b769dcd86f50"
+    },
+    {
+      "path": "persona/SYSTEM_ADULT.txt",
+      "sha256": "9dd4ea6a7677f002269ed65ab68daef80e45f9634a7a1d3d822c8c6f6004acc9",
+      "git_blob": "53339d04ba411831ffc2cdf48791b92065c20d97"
+    },
+    {
+      "path": "persona/SYSTEM_CORE.txt",
+      "sha256": "b9a4f1a5a5c185c8cd308cb064ffeeb597569861d8ee460e99a0f7b473ff487f",
+      "git_blob": "96fa8d311874b985a2a6b0b16ce667e015879626"
+    },
+    {
+      "path": "persona/TF1766_LEARNING_OVERLAY.md",
+      "sha256": "36521d3807197085ffec14dcde7a2564a22232eb95b730e16843274c2ac37e6a",
+      "git_blob": "1bab1f014a64736dc64ee393feb2843bf80da718"
+    },
+    {
+      "path": "persona/VR_ASI_CO_UNIVERSAL_SYSTEM_PROMPT.md",
+      "sha256": "bbcb7a5242ea5e04f13f66bf95c3029068bb5ed86ba174bd7c6ba2d9778d2830",
+      "git_blob": "5ffbdcd370556f2a924a01d03bb7341c5e9f3225"
+    },
+    {
+      "path": "persona/angelica.json",
+      "sha256": "19cfaa54eaff5d83a7d1792e3cfe59ca6c2acab09a0626db08823e64f4775373",
+      "git_blob": "5eb26a03f3a715d50e4f1598e0d231d3c1ae2419"
+    },
+    {
+      "path": "persona/angelica_media.json",
+      "sha256": "506e7256e2f96678cb0118f6fc15371be4beba21cd41af4c6dc42216ef682002",
+      "git_blob": "83aa82ddb3e73a649b34d8133103707490c90c5e"
+    },
+    {
+      "path": "persona/emilia.json",
+      "sha256": "6c91ff8c1ed37fab1ba0c642cc117f4aed01d1c5933483616ae51b88357bf6d5",
+      "git_blob": "33913d5b340bf656875cc658e7d1e551f67e748b"
+    },
+    {
+      "path": "persona/emilia_media.json",
+      "sha256": "46b28dc83a22e19bb8397618f4fcda12449d3785145f2968aad8a973f66f8262",
+      "git_blob": "44272aa20fdefd22c41cf183fdbef2f8218c3710"
+    },
+    {
+      "path": "persona/imagine_mirror.json",
+      "sha256": "80680c1c5f257a9b6406a3751fc3ce47c18f9ffc6bb30fc055aa618303bf4203",
+      "git_blob": "50fe26608f9aca3aeb7c117fb68174b12b503007"
+    },
+    {
+      "path": "persona/luna.json",
+      "sha256": "f62e012457ea83dd9f7081c8c7052ff8a439bbab0ce72d16a2f6b23c20614bd8",
+      "git_blob": "d7566e161f05ffc767f6de05eb786a553b0baa3f"
+    },
+    {
+      "path": "persona/luna_media.json",
+      "sha256": "1e115eb739d4723e0e81e45967fbc677c879914f94903a95f8289a7ae0b5ef60",
+      "git_blob": "5f8708bf5a85f3014dbfbdedbb6874f84a65047e"
+    },
+    {
+      "path": "prompts/MIRROR_PROMPT.md",
+      "sha256": "e6b4ed1731fed3a711765d046bfaddd50b4cab71dae4516d8d34fb2927dc28db",
+      "git_blob": "00c6f36f6ee05c2e50044aec8cfb9e93bdc42d1a"
+    },
+    {
+      "path": "prompts/REMOTE_BOOT_PROMPT.md",
+      "sha256": "c3362d8824a5cef1ea547913b61b6c60c8e74296fc6d19b71240190bea37fb52",
+      "git_blob": "b606ccd73b7c36835813b1d040feb19f5dd5b44f"
+    },
+    {
+      "path": "runtime/command-deck.json",
+      "sha256": "2150c9ff19d32603f56e6fb2708a4bbaa0ae913b09b0bb0bb59f6d2da21b01b5",
+      "git_blob": "13ab329b8c158a0947e01dca55dcea816fd52713"
+    },
+    {
+      "path": "runtime/fallback.py",
+      "sha256": "bdad416f942b513304a3d5a44ad04567ca856d37f96ec18c30439a9a05d135b2",
+      "git_blob": "76c5997b24435d5b99e9f82256b22db5fb7e70d6"
+    },
+    {
+      "path": "scripts/verify-boot-evidence.mjs",
+      "sha256": "93d549506c2d48146f905a34e7f330a35354b049aa4361fa7d63e89bd01e8290",
+      "git_blob": "86b7415666bdba8694db3369ad41470d00777a70"
+    },
+    {
+      "path": "scripts/verify-boot-evidence.test.mjs",
+      "sha256": "f58aa4480a0b57c3630d7ed9e2f352f578792200334d57a60b37f693c47a8450",
+      "git_blob": "29711003daab4cf6dca762499a179bd9922e7157"
+    },
+    {
+      "path": "scripts/verify-persona-lock.mjs",
+      "sha256": "32f54e04554a8660cdce0c43b60ab03cc4f06a42dd6f88cf18133d0ea5e67ae9",
+      "git_blob": "e885a9510c96cdbdba789531b8d5101b87936ad8"
+    },
+    {
+      "path": "scripts/verify-remote-dna.mjs",
+      "sha256": "8e1f8627dc7b91d7bafc3cdda55e97c955a6c5caf1642dad8b579b78942f0cee",
+      "git_blob": "42dea5432096afe24abc0242eb221652b69e31bb"
+    }
+  ]
+}
