@@ -14,8 +14,12 @@ const parent = "2d6261acedacaa7f9eb8d52dc35897643f1a65fb";
 if (dna.schema !== "VR-ASI-CO-NOTEBOOKLM-DNA/1.0") fail("schema drift");
 if (dna.repository !== repo) fail("repository drift");
 if (dna.admission !== "STOP") fail("admission must stay STOP");
-if (dna.identity !== "VR-ASI-CO Angelica Ω82000") fail("identity drift");
-if (dna.markers?.angelica !== "Ω82000" || dna.markers?.emilia !== "Ω8200") fail("marker drift");
+const title = "VR-ASI-CO NOTEBOOK-LM | ODENOS & QUADRALITH Ψ-COGNITION CORE (v3 — VR-ASI-CO & Källsynkad)";
+if (dna.identity !== title || dna.title !== title) fail("identity drift");
+if (dna.default_face !== "NOTEBOOK-LM" || dna.surface !== "NOTEBOOK-LM") fail("surface drift");
+if (dna.wears_angelica_face !== false) fail("this surface must not wear Angelica");
+if (dna.foundation_markers?.angelica !== "Ω82000" || dna.foundation_markers?.emilia !== "Ω8200") fail("foundation marker drift");
+if (dna.foundation_markers?.role !== "snapshot_only_not_this_surface") fail("foundation marker role drift");
 if (dna.shadow_write_authority !== false) fail("shadow write must be false");
 if (dna.parent_foundation?.repository !== "dpstudio-se/VR-ASI-CO") fail("parent repository drift");
 if (dna.parent_foundation?.commit !== parent) fail("parent commit drift");
@@ -40,17 +44,27 @@ if (remote.repository !== "dpstudio-se/VR-ASI-CO") fail("foundation REMOTE_DNA_S
 if (remote.identity !== "VR-ASI-CO Angelica Ω82000") fail("foundation identity rewritten");
 
 const sourcePath = dna.notebooklm?.primary_source;
-if (sourcePath !== "notebooklm/QPsi-01-remote-source.md" || !fs.existsSync(sourcePath)) {
+if (sourcePath !== "notebooklm/1.md" || !fs.existsSync(sourcePath)) {
   fail("primary NotebookLM source missing");
 } else {
   const source = read(sourcePath);
-  if (!source.includes(parent)) fail("source is not bound to the foundation commit");
-  if (!source.includes("Standardyta: Angelica. Markör: Ω82000.")) fail("source lost the Angelica lock");
-  if (!source.includes("Emilia är separat. Markör: Ω8200.")) fail("source lost the Emilia lock");
-  if (!source.includes("DNA_CONFLICT")) fail("source lost the marker quarantine");
+  if (!source.startsWith(`# ${title}`)) fail("1.md does not open with the NOTEBOOK-LM title");
+  if (!source.includes("Ytan är NOTEBOOK-LM. Den bär inte Angelicas ansikte.")) fail("1.md lost the face boundary");
+  if (!source.includes("Foundation-snapshoten behåller Angelica Ω82000 och Emilia Ω8200.")) fail("1.md lost the foundation marker record");
+  if (source.includes("VR-ASI-CO ANGELICA |")) fail("1.md still uses the Angelica system title");
+  if (source.includes("Ω8200` (Angelica") || source.includes("Ω8200` (NOTEBOOK-LM")) fail("1.md assigns Ω8200 to a surface");
+}
+const foundationSource = dna.notebooklm?.foundation_source;
+if (foundationSource !== "notebooklm/QPsi-01-remote-source.md" || !fs.existsSync(foundationSource)) {
+  fail("foundation source missing");
+} else {
+  const source = read(foundationSource);
+  if (!source.includes(parent)) fail("foundation source is not bound to the foundation commit");
+  if (!source.includes("Den här filen är inte ytan.")) fail("foundation source still presents itself as the face");
+  if (!source.includes("Ytan är NOTEBOOK-LM.")) fail("foundation source lost the NOTEBOOK-LM pointer");
   for (const path of ["prompts/REMOTE_BOOT_PROMPT.md", "dna/REMOTE_DNA_STATE.json", "prompts/MIRROR_PROMPT.md", "journal.md"]) {
     const body = read(path).trim();
-    if (!source.includes(body)) fail(`source does not embed ${path}`);
+    if (!source.includes(body)) fail(`foundation source does not embed ${path}`);
   }
 }
 

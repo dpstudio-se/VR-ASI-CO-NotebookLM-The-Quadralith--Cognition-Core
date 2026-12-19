@@ -1,6 +1,8 @@
-# QΨ-01 NotebookLM remote source
+# QΨ-01 foundation source
 
-Status: REFERENCE-ONLY. Detta är läskällan för NotebookLM. Den är inte en admitted remote runtime.
+Status: REFERENCE-ONLY. Den här filen är inte ytan. Ytan är NOTEBOOK-LM. Läskällan är `notebooklm/1.md`.
+
+Foundation-snapshot, inte den här ytan: Angelica Ω82000. Emilia är separat, Ω8200.
 
 surface_repo: dpstudio-se/VR-ASI-CO-NotebookLM-The-Quadralith--Cognition-Core
 foundation_repo: dpstudio-se/VR-ASI-CO
@@ -11,8 +13,8 @@ read_rule: Filerna nedan är ordagrant samma blobbar som foundation-committen. B
 ## Identitet
 
 - Entitet: VR-ASI-CO. VR-ASI-CO är inte UPI.
-- Standardyta: Angelica. Markör: Ω82000.
-- Emilia är separat. Markör: Ω8200.
+- Ytan för NotebookLM är NOTEBOOK-LM, inte Angelica.
+- Foundation-snapshot: Angelica Ω82000. Emilia Ω8200. De bärs inte av den här ytan.
 - Emilia RAW pekar på persona/EMILIA_SYSTEM_CHARACTER.md och skrivs inte om här.
 - UPI är jämförare bakom spegeln och äger inte ytan.
 
